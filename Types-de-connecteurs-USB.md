@@ -14,13 +14,13 @@ Il peut être utilisé pour connecter différents appareils comme des clés USB,
 
 Le connecteur USB Type-B possède une forme différente du Type-A.
 
-Il a notamment été utilisé sur certains périphériques informatiques comme les imprimantes.
+Il a notamment été utilisé sur certains périphériques informatiques comme les imprimantes et les scanners.
 
 ## Mini-USB
 
 Le Mini-USB est un ancien format de connecteur.
 
-Il a notamment été utilisé sur certains appareils photo, appareils électroniques et autres équipements.
+Il a notamment été utilisé sur certains appareils photo, lecteurs MP3 et autres équipements électroniques.
 
 Il est aujourd'hui beaucoup moins courant.
 
@@ -28,7 +28,7 @@ Il est aujourd'hui beaucoup moins courant.
 
 Le Micro-USB est un connecteur plus petit que le Mini-USB.
 
-Il a été très utilisé sur de nombreux smartphones, appareils électroniques et accessoires.
+Il a été très utilisé sur de nombreux smartphones, tablettes, disques externes et accessoires.
 
 Il est progressivement remplacé par l'USB Type-C sur de nombreux appareils récents.
 
@@ -40,14 +40,34 @@ Sa forme permet de brancher le câble dans les deux sens.
 
 L'USB Type-C peut être utilisé avec différentes technologies et capacités USB, notamment USB 2.0, USB 3.x et USB4, selon le matériel et le câble utilisés.
 
+Il peut également être utilisé avec USB Power Delivery (USB PD) pour gérer l'alimentation électrique.
+
 Il est donc important de ne pas confondre le connecteur USB Type-C avec la version de la technologie USB.
 
-## Tableau récapitulatif
+## Tableau récapitulatif des connecteurs USB
 
-| Connecteur | Caractéristique principale | Exemple d'utilisation |
-|---|---|---|
-| USB Type-A | Connecteur rectangulaire très répandu | Ordinateurs, clés USB |
-| USB Type-B | Connecteur utilisé sur certains périphériques | Imprimantes |
-| Mini-USB | Ancien petit connecteur | Anciens appareils électroniques |
-| Micro-USB | Petit connecteur très répandu auparavant | Smartphones et accessoires |
-| USB Type-C | Connecteur réversible | Smartphones, ordinateurs et autres appareils récents |
+| Type de connecteur | Forme | Utilisation principale | Versions USB possibles |
+|---|---|---|---|
+| USB Type-A | Rectangulaire | Ordinateurs, claviers, souris, clés USB | USB 2.0, USB 3.x |
+| USB Type-B | Carrée avec des bords biseautés | Imprimantes, scanners et certains périphériques | USB 2.0, USB 3.x |
+| Mini-USB | Petit connecteur | Anciens appareils photo, lecteurs MP3 et appareils électroniques | Principalement USB 2.0 |
+| Micro-USB | Petit et fin | Anciens smartphones, tablettes et accessoires | USB 2.0, parfois USB 3.x |
+| USB Type-C | Petit et réversible | Smartphones, ordinateurs portables, tablettes, écrans | USB 2.0, USB 3.x, USB4 |
+
+## Différence entre connecteur et version USB
+
+Il ne faut pas confondre le type de connecteur avec la version de la technologie USB.
+
+Le connecteur correspond à la forme physique utilisée pour brancher le câble ou le périphérique.
+
+La version USB correspond aux caractéristiques techniques de la connexion, notamment ses performances et son débit.
+
+Par exemple, un connecteur USB Type-C peut être utilisé avec différentes versions de la technologie USB selon le matériel et le câble.
+
+## Conclusion
+
+Les différents connecteurs USB permettent de connecter de nombreux appareils.
+
+Les principaux connecteurs étudiés sont le Type-A, le Type-B, le Mini-USB, le Micro-USB et le Type-C.
+
+L'USB Type-C est aujourd'hui particulièrement utilisé sur les appareils récents grâce à son format réversible et à sa compatibilité avec différentes fonctionnalités USB.
