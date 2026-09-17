@@ -68,7 +68,7 @@ Par exemple, un connecteur USB Type-C peut être utilisé avec différentes vers
 
 L'image ci-dessous présente les différents types de connecteurs USB, leurs ports, leurs versions, leurs protocoles et leurs principales utilisations.
 
-![Types de connecteurs USB et protocoles](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/images/usb-connecteurs-protocoles.png)
+![Types de connecteurs USB et protocoles](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-connecteurs-protocoles.png)
 
 ## Conclusion
 
