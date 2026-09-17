@@ -30,7 +30,7 @@ Le Micro-USB est un connecteur plus petit que le Mini-USB.
 
 Il a été très utilisé sur de nombreux smartphones, tablettes, disques externes et accessoires.
 
-Il est progressivement remplacé par l'USB Type-C sur de nombreux appareils récents.
+Il est progressivement remplacé par l'USB Type-C sur les appareils récents.
 
 ## USB Type-C
 
@@ -46,7 +46,7 @@ Il est donc important de ne pas confondre le connecteur USB Type-C avec la versi
 
 ## Tableau récapitulatif des connecteurs USB
 
-| Type de connecteur | Forme | Utilisation principale | Versions protocoles USB possibles |
+| Type de connecteur | Forme | Utilisation principale | Versions USB possibles |
 |---|---|---|---|
 | USB Type-A | Rectangulaire | Ordinateurs, claviers, souris, clés USB | USB 2.0, USB 3.x |
 | USB Type-B | Carrée avec des bords biseautés | Imprimantes, scanners et certains périphériques | USB 2.0, USB 3.x |
@@ -64,10 +64,16 @@ La version USB correspond aux caractéristiques techniques de la connexion, nota
 
 Par exemple, un connecteur USB Type-C peut être utilisé avec différentes versions de la technologie USB selon le matériel et le câble.
 
+## Illustration
+
+L'image ci-dessous présente les différents types de connecteurs USB, leurs ports, leurs versions, leurs protocoles et leurs principales utilisations.
+
+![Types de connecteurs USB et protocoles](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/images/usb-connecteurs-protocoles.png)
+
 ## Conclusion
 
-Les différents connecteurs USB permettent de connecter de nombreux appareils.
+Les principaux connecteurs USB sont le Type-A, le Type-B, le Mini-USB, le Micro-USB et le Type-C.
 
-Les principaux connecteurs étudiés sont le Type-A, le Type-B, le Mini-USB, le Micro-USB et le Type-C.
+Chaque connecteur possède une forme et des utilisations différentes.
 
-L'USB Type-C est aujourd'hui particulièrement utilisé sur les appareils récents grâce à son format réversible et à sa compatibilité avec différentes fonctionnalités USB.
+Il faut cependant retenir que le type de connecteur ne détermine pas à lui seul la version ou les performances de l'USB.
