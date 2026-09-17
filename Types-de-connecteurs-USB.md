@@ -44,16 +44,6 @@ Il peut également être utilisé avec USB Power Delivery (USB PD) pour gérer l
 
 Il est donc important de ne pas confondre le connecteur USB Type-C avec la version de la technologie USB.
 
-## Tableau récapitulatif des connecteurs USB
-
-| Type de connecteur | Forme | Utilisation principale | Versions USB possibles |
-|---|---|---|---|
-| USB Type-A | Rectangulaire | Ordinateurs, claviers, souris, clés USB | USB 2.0, USB 3.x |
-| USB Type-B | Carrée avec des bords biseautés | Imprimantes, scanners et certains périphériques | USB 2.0, USB 3.x |
-| Mini-USB | Petit connecteur | Anciens appareils photo, lecteurs MP3 et appareils électroniques | Principalement USB 2.0 |
-| Micro-USB | Petit et fin | Anciens smartphones, tablettes et accessoires | USB 2.0, parfois USB 3.x |
-| USB Type-C | Petit et réversible | Smartphones, ordinateurs portables, tablettes, écrans | USB 2.0, USB 3.x, USB4 |
-
 ## Différence entre connecteur et version USB
 
 Il ne faut pas confondre le type de connecteur avec la version de la technologie USB.
@@ -66,7 +56,7 @@ Par exemple, un connecteur USB Type-C peut être utilisé avec différentes vers
 
 ## Illustration
 
-L'image ci-dessous présente les différents types de connecteurs USB, leurs ports, leurs versions, leurs protocoles et leurs principales utilisations.
+L'image ci-dessous présente les différents types de connecteurs USB, leurs ports, leurs versions, leurs protocoles, leurs débits, leur alimentation et leurs principales utilisations.
 
 ![Types de connecteurs USB et protocoles](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-connecteurs-protocoles.png)
 
