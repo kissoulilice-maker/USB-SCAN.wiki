@@ -46,7 +46,7 @@ Il est donc important de ne pas confondre le connecteur USB Type-C avec la versi
 
 ## Tableau récapitulatif des connecteurs USB
 
-| Type de connecteur | Forme | Utilisation principale | Versions USB possibles |
+| Type de connecteur | Forme | Utilisation principale | Versions protocoles USB possibles |
 |---|---|---|---|
 | USB Type-A | Rectangulaire | Ordinateurs, claviers, souris, clés USB | USB 2.0, USB 3.x |
 | USB Type-B | Carrée avec des bords biseautés | Imprimantes, scanners et certains périphériques | USB 2.0, USB 3.x |
