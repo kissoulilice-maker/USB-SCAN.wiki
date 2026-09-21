@@ -1,71 +1,89 @@
 # Types de connecteurs USB
 
-Les connecteurs USB existent sous différentes formes. Chaque type de connecteur possède une forme physique différente et peut être utilisé sur différents appareils.
+Les connecteurs USB existent sous différentes formes. Ils peuvent être présents sous forme de connecteur mâle (fiche) ou de connecteur femelle (port).
+
+Le connecteur mâle est généralement présent à l'extrémité du câble ou d'un périphérique.
+
+Le connecteur femelle correspond au port dans lequel le connecteur mâle est inséré.
 
 ## USB Type-A
 
-Le connecteur USB Type-A est un connecteur rectangulaire très répandu.
+Le USB Type-A est un connecteur rectangulaire très répandu.
 
-Il est notamment présent sur de nombreux ordinateurs et périphériques.
+Le connecteur mâle se trouve notamment sur les câbles et certaines clés USB.
 
-Il peut être utilisé pour connecter différents appareils comme des clés USB, des claviers ou des souris.
+Le connecteur femelle est présent sur de nombreux ordinateurs, chargeurs et périphériques.
 
 ## USB Type-B
 
-Le connecteur USB Type-B possède une forme différente du Type-A.
+Le USB Type-B possède une forme carrée avec des angles biseautés.
 
-Il a notamment été utilisé sur certains périphériques informatiques comme les imprimantes et les scanners.
+Il a notamment été utilisé sur des imprimantes et des scanners.
+
+Le connecteur mâle est généralement présent sur le câble et le connecteur femelle sur le périphérique.
 
 ## Mini-USB
 
 Le Mini-USB est un ancien format de connecteur.
 
-Il a notamment été utilisé sur certains appareils photo, lecteurs MP3 et autres équipements électroniques.
+Il a notamment été utilisé sur des appareils photo, des lecteurs MP3 et certains appareils électroniques.
 
 Il est aujourd'hui beaucoup moins courant.
 
 ## Micro-USB
 
-Le Micro-USB est un connecteur plus petit que le Mini-USB.
+Le Micro-USB est plus petit que le Mini-USB.
 
-Il a été très utilisé sur de nombreux smartphones, tablettes, disques externes et accessoires.
+Il a été largement utilisé sur les anciens smartphones, tablettes, accessoires et disques externes.
 
-Il est progressivement remplacé par l'USB Type-C sur les appareils récents.
+Il est progressivement remplacé par l'USB Type-C.
 
 ## USB Type-C
 
 L'USB Type-C est un connecteur moderne et réversible.
 
-Sa forme permet de brancher le câble dans les deux sens.
+Le connecteur mâle peut être inséré dans les deux sens.
 
-L'USB Type-C peut être utilisé avec différentes versions de la technologie USB, notamment USB 2.0, USB 3.x et USB4, selon le matériel et le câble utilisés.
+Le port femelle Type-C est présent sur de nombreux smartphones, ordinateurs, tablettes et autres appareils récents.
 
-Il peut également être utilisé avec USB Power Delivery (USB PD) pour gérer l'alimentation électrique.
-
-Il est donc important de ne pas confondre le connecteur USB Type-C avec la version de la technologie USB.
+Le Type-C peut être utilisé avec différentes versions USB, notamment USB 2.0, USB 3.x et USB4.
 
 ## Tableau récapitulatif
 
-| Image du connecteur | Connecteur | Technologies / versions | Débit maximal théorique | Fonctions possibles | Exemples d'utilisation |
-|---|---|---|---:|---|---|
-| ![USB Type-A](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-a.png) | USB Type-A | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 20 Gbit/s selon la version | Données, alimentation | PC, clavier, souris, clé USB |
-| ![USB Type-B](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-b.png) | USB Type-B | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Données, alimentation | Imprimante, scanner |
-| ![Mini-USB](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/mini-usb.png) | Mini-USB | USB 1.x, USB 2.0 | Jusqu'à 480 Mbit/s | Données, alimentation | Appareil photo, ancien lecteur MP3 |
-| ![Micro-USB](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/micro-usb.png) | Micro-USB | USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Données, alimentation | Smartphone, tablette, disque externe |
-| ![USB Type-C](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-c.png) | USB Type-C | USB 2.0, USB 3.x, USB4 | Jusqu'à 80 Gbit/s selon la version | Données, alimentation, USB PD, DisplayPort Alt Mode | Smartphone, PC, tablette, écran |
+| Connecteur | Image du connecteur mâle | Image du connecteur femelle | Technologies / versions | Débit maximal théorique | Exemples d'utilisation |
+|---|---|---|---|---:|---|
+| USB Type-A | ![USB Type-A mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-a-male.png) | ![USB Type-A femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-a-female.png) | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 20 Gbit/s selon la version | PC, clavier, souris, clé USB |
+| USB Type-B | ![USB Type-B mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-b-male.png) | ![USB Type-B femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-b-female.png) | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Imprimante, scanner |
+| Mini-USB | ![Mini-USB mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/mini-usb-male.png) | ![Mini-USB femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/mini-usb-female.png) | USB 1.x, USB 2.0 | Jusqu'à 480 Mbit/s | Appareil photo, ancien lecteur MP3 |
+| Micro-USB | ![Micro-USB mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/micro-usb-male.png) | ![Micro-USB femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/micro-usb-female.png) | USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Smartphone, tablette, disque externe |
+| USB Type-C | ![USB Type-C mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-c-male.png) | ![USB Type-C femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-c-female.png) | USB 2.0, USB 3.x, USB4 | Jusqu'à 80 Gbit/s selon la version | Smartphone, PC, tablette, écran |
 
-> **Attention :** USB Type-C désigne la forme du connecteur. USB 2.0, USB 3.x et USB4 désignent des versions ou spécifications USB. Un connecteur Type-C ne garantit donc pas à lui seul un débit précis.
+## Différence entre mâle et femelle
 
-## Illustration
+Le **connecteur mâle** est la partie qui s'insère dans un port.
 
-L'image ci-dessous présente les différents types de connecteurs USB, leurs ports, leurs versions, leurs débits, leur alimentation et leurs principales utilisations.
+Le **connecteur femelle** est le port qui reçoit le connecteur mâle.
+
+Par exemple, pour un câble USB Type-C, l'embout du câble est le connecteur mâle tandis que le port USB Type-C présent sur un smartphone ou un ordinateur est le connecteur femelle.
+
+## Attention aux versions USB
+
+Il ne faut pas confondre le type de connecteur avec la version USB.
+
+Le connecteur correspond à la forme physique du branchement.
+
+La version USB correspond aux caractéristiques techniques de la connexion, notamment le débit et les fonctionnalités.
+
+Par exemple, un port USB Type-C peut prendre en charge différentes versions ou fonctionnalités USB selon l'appareil et le câble utilisés.
+
+## Illustration générale
 
 ![Types de connecteurs USB et protocoles](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-connecteurs-protocoles.png)
 
 ## Conclusion
 
-Les principaux connecteurs USB sont le Type-A, le Type-B, le Mini-USB, le Micro-USB et le Type-C.
+Les principaux connecteurs étudiés sont le Type-A, le Type-B, le Mini-USB, le Micro-USB et le Type-C.
 
-Chaque connecteur possède une forme et des utilisations différentes.
+Chaque connecteur possède une forme différente et peut être utilisé comme connecteur mâle ou comme port femelle.
 
-Il faut cependant retenir que le type de connecteur ne détermine pas à lui seul la version ou les performances de l'USB.
+Le type de connecteur ne suffit cependant pas à déterminer les performances de la connexion USB.
