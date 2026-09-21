@@ -38,21 +38,23 @@ L'USB Type-C est un connecteur moderne et réversible.
 
 Sa forme permet de brancher le câble dans les deux sens.
 
-L'USB Type-C peut être utilisé avec différentes technologies et capacités USB, notamment USB 2.0, USB 3.x et USB4, selon le matériel et le câble utilisés.
+L'USB Type-C peut être utilisé avec différentes versions de la technologie USB, notamment USB 2.0, USB 3.x et USB4, selon le matériel et le câble utilisés.
 
 Il peut également être utilisé avec USB Power Delivery (USB PD) pour gérer l'alimentation électrique.
 
 Il est donc important de ne pas confondre le connecteur USB Type-C avec la version de la technologie USB.
 
-## Différence entre connecteur et version USB
+## Tableau récapitulatif
 
-Il ne faut pas confondre le type de connecteur avec la version de la technologie USB.
+| Connecteur | Technologies / versions | Débit maximal théorique | Fonctions possibles | Exemples d'utilisation |
+|---|---|---:|---|---|
+| USB Type-A | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 20 Gbit/s selon la version | Données, alimentation | PC, clavier, souris, clé USB |
+| USB Type-B | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Données, alimentation | Imprimante, scanner |
+| Mini-USB | USB 1.x, USB 2.0 | Jusqu'à 480 Mbit/s | Données, alimentation | Appareil photo, ancien lecteur MP3 |
+| Micro-USB | USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Données, alimentation | Smartphone, tablette, disque externe |
+| USB Type-C | USB 2.0, USB 3.x, USB4 | Jusqu'à 80 Gbit/s selon la version | Données, alimentation, USB PD, DisplayPort Alt Mode | Smartphone, PC, tablette, écran |
 
-Le connecteur correspond à la forme physique utilisée pour brancher le câble ou le périphérique.
-
-La version USB correspond aux caractéristiques techniques de la connexion, notamment ses performances et son débit.
-
-Par exemple, un connecteur USB Type-C peut être utilisé avec différentes versions de la technologie USB selon le matériel et le câble.
+> **Attention :** USB Type-C désigne la forme du connecteur. USB 2.0, USB 3.x et USB4 désignent des versions ou spécifications USB. Un connecteur Type-C ne garantit donc pas à lui seul un débit précis.
 
 ## Illustration
 
