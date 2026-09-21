@@ -50,13 +50,13 @@ Le Type-C peut être utilisé avec différentes versions USB, notamment USB 2.0,
 
 ## Tableau récapitulatif
 
-| Connecteur | Image du connecteur mâle | Image du connecteur femelle | Technologies / versions | Débit maximal théorique | Exemples d'utilisation |
-|---|---|---|---|---:|---|
-| USB Type-A | ![USB Type-A mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-a-male.png) | ![USB Type-A femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-a-female.png) | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 20 Gbit/s selon la version | PC, clavier, souris, clé USB |
-| USB Type-B | ![USB Type-B mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-b-male.png) | ![USB Type-B femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-b-female.png) | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Imprimante, scanner |
-| Mini-USB | ![Mini-USB mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/mini-usb-male.png) | ![Mini-USB femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/mini-usb-female.png) | USB 1.x, USB 2.0 | Jusqu'à 480 Mbit/s | Appareil photo, ancien lecteur MP3 |
-| Micro-USB | ![Micro-USB mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/micro-usb-male.png) | ![Micro-USB femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/micro-usb-female.png) | USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Smartphone, tablette, disque externe |
-| USB Type-C | ![USB Type-C mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-c-male.png) | ![USB Type-C femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-c-female.png) | USB 2.0, USB 3.x, USB4 | Jusqu'à 80 Gbit/s selon la version | Smartphone, PC, tablette, écran |
+| Connecteur | Connecteur mâle (fiche) | Connecteur femelle (port) | Technologies / versions | Débit maximal théorique | Exemples d'utilisation | Illustration générale |
+|---|---|---|---|---:|---|---|
+| **USB Type-A** | ![USB Type-A mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-a-male.png) | ![USB Type-A femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-a-female.png) | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 20 Gbit/s selon la version | PC, clavier, souris, clé USB | ![USB connecteurs et protocoles](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-connecteurs-protocoles.png) |
+| **USB Type-B** | ![USB Type-B mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-b-male.png) | ![USB Type-B femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-b-female.png) | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Imprimante, scanner | — |
+| **Mini-USB** | ![Mini-USB mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/mini-usb-male.png) | ![Mini-USB femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/mini-usb-female.png) | USB 1.x, USB 2.0 | Jusqu'à 480 Mbit/s | Appareil photo, ancien lecteur MP3 | — |
+| **Micro-USB** | ![Micro-USB mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/micro-usb-male.png) | ![Micro-USB femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/micro-usb-female.png) | USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Smartphone, tablette, disque externe | — |
+| **USB Type-C** | ![USB Type-C mâle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-c-male.png) | ![USB Type-C femelle](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-c-female.png) | USB 2.0, USB 3.x, USB4 | Jusqu'à 80 Gbit/s selon la version | Smartphone, PC, tablette, écran | — |
 
 ## Différence entre mâle et femelle
 
@@ -75,10 +75,6 @@ Le connecteur correspond à la forme physique du branchement.
 La version USB correspond aux caractéristiques techniques de la connexion, notamment le débit et les fonctionnalités.
 
 Par exemple, un port USB Type-C peut prendre en charge différentes versions ou fonctionnalités USB selon l'appareil et le câble utilisés.
-
-## Illustration générale
-
-![Types de connecteurs USB et protocoles](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-connecteurs-protocoles.png)
 
 ## Conclusion
 
