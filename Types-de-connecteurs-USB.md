@@ -46,19 +46,19 @@ Il est donc important de ne pas confondre le connecteur USB Type-C avec la versi
 
 ## Tableau récapitulatif
 
-| Connecteur | Technologies / versions | Débit maximal théorique | Fonctions possibles | Exemples d'utilisation |
-|---|---|---:|---|---|
-| USB Type-A | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 20 Gbit/s selon la version | Données, alimentation | PC, clavier, souris, clé USB |
-| USB Type-B | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Données, alimentation | Imprimante, scanner |
-| Mini-USB | USB 1.x, USB 2.0 | Jusqu'à 480 Mbit/s | Données, alimentation | Appareil photo, ancien lecteur MP3 |
-| Micro-USB | USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Données, alimentation | Smartphone, tablette, disque externe |
-| USB Type-C | USB 2.0, USB 3.x, USB4 | Jusqu'à 80 Gbit/s selon la version | Données, alimentation, USB PD, DisplayPort Alt Mode | Smartphone, PC, tablette, écran |
+| Image du connecteur | Connecteur | Technologies / versions | Débit maximal théorique | Fonctions possibles | Exemples d'utilisation |
+|---|---|---|---:|---|---|
+| ![USB Type-A](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-a.png) | USB Type-A | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 20 Gbit/s selon la version | Données, alimentation | PC, clavier, souris, clé USB |
+| ![USB Type-B](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-b.png) | USB Type-B | USB 1.x, USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Données, alimentation | Imprimante, scanner |
+| ![Mini-USB](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/mini-usb.png) | Mini-USB | USB 1.x, USB 2.0 | Jusqu'à 480 Mbit/s | Données, alimentation | Appareil photo, ancien lecteur MP3 |
+| ![Micro-USB](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/micro-usb.png) | Micro-USB | USB 2.0, USB 3.x | Jusqu'à 5 Gbit/s selon la version | Données, alimentation | Smartphone, tablette, disque externe |
+| ![USB Type-C](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-type-c.png) | USB Type-C | USB 2.0, USB 3.x, USB4 | Jusqu'à 80 Gbit/s selon la version | Données, alimentation, USB PD, DisplayPort Alt Mode | Smartphone, PC, tablette, écran |
 
 > **Attention :** USB Type-C désigne la forme du connecteur. USB 2.0, USB 3.x et USB4 désignent des versions ou spécifications USB. Un connecteur Type-C ne garantit donc pas à lui seul un débit précis.
 
 ## Illustration
 
-L'image ci-dessous présente les différents types de connecteurs USB, leurs ports, leurs versions, leurs protocoles, leurs débits, leur alimentation et leurs principales utilisations.
+L'image ci-dessous présente les différents types de connecteurs USB, leurs ports, leurs versions, leurs débits, leur alimentation et leurs principales utilisations.
 
 ![Types de connecteurs USB et protocoles](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-connecteurs-protocoles.png)
 
