@@ -76,10 +76,6 @@ La version USB correspond aux caractéristiques techniques de la connexion, nota
 
 Par exemple, un port USB Type-C peut prendre en charge différentes versions ou fonctionnalités USB selon l'appareil et le câble utilisés.
 
-## Illustration générale
-
-![Types de connecteurs USB et protocoles](https://raw.githubusercontent.com/kissoulilice-maker/USB-SCAN/main/usb-connecteurs-protocoles.png)
-
 ## Conclusion
 
 Les principaux connecteurs étudiés sont le Type-A, le Type-B, le Mini-USB, le Micro-USB et le Type-C.
